@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es-ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <a href="./pseudoclases.html">Pseudoclases</a>
+    <!-- Block Element Modifier = BEM // Modificador de elementos en bloque -->
+     <section class="flex">
+        <article class="card">
+            <h2 class="card__titulo">Pera Luminosa</h2>
+            <img class="card__imagen" src="/mag.jpg.jpg" alt="">
+            <p class="card__texto">La lampara mas linda</p>
+            <button class="card__boton">Comprar</button>
+        </article>
+
+        <article class="card">
+            <h2 class="card__titulo">Pera Luminosa</h2>
+            <img class="card__imagen" src="/mag.jpg.jpg" alt="">
+            <p class="card__texto">La lampara mas linda</p>
+            <button class="card__boton--agotado">Comprar</button>
+        </article>
+     </section>
+
+     <!-- La card es el bloque.
+      Tiene un titulo, una imagen, un parrafo y un boton.
+      Con doble guion bajo separa el bloque del elemento.
+      Despues en nuestro CSS podemos nombrar a cada uno y darle su propio diseno
+      Es para separar las nomenclaturas y que otro disenador entienda.
+      
+      Para darle 2 clases a un mismo elemento ponemos espacio dentro del ""=
+          <h2 class="card__titulo cardeishon">Pera Luminosa
+
+            DOBLE GUION BAJO= separa el bloque (card) del elemento(boton). 
+            DOBLE GUION MEDIO= separa el elemento del modificador(agotado).
+          </h2>
+      -->
+
+      <!-- Para poner un boton y que cuando apoyes el cursor en el cambie en CSS pones=
+       cursor: pointer;
+       -->
+</body>
+</html>

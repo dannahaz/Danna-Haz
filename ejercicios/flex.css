@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: aqua;
+}
+
+.caja{
+    margin: 15px;
+    background-color: crimson;
+    height: 15vh;
+    width: 25vw;
+}
+
+/*
+Para empezar a trabajar con flexbox, lo primero que tenemos que hacer es indicarle al contenedor padre (main) de las 5 cajas:
+*/
+.flex{
+   display: flex; /* // para que las cajas queden alineadas una al lado de la otra*/
+   /* flex-wrap: wrap;  las cajas recuperan su tamano original y se acomodan en filas CUANDO NO QUIERO QUE ME OCUPE EL 100% DE LA PAG PORQUE ME ACHICA EL TAMANO DE MIS CAJAS*/
+   /* flex-direction: column;  las cajas recuperan su tamano riginal y se acomodan en columnas*/
+    flex-flow: row wrap ; /* se pueden poner ambas, fila y columna // ESTE ES LO QUE TENGO QUE UTILIZAR*/
+    /* justify-content: x;  Toma el eje principal (X) y el secundario (Y) // Con esto yo puedo empezar a ordenar
+    podemos poner start; para que empiece donde empieza la pagina
+    podemos poner center; y alinea las cajas en la pagina
+    podemos poner end; para que se vaya al final
+    podemos darles espacios predefinidos con:
+     space-around; me toma el espacio que yo tengo a disposicion y amplia los bordes invisibles
+     space-between; me mantiene los espacios y los bordes de afuera son el margin
+     space-evenly; me toma la cantidad de columnas y se distribuye equitativamente
+     */
+
+/* No recibe los spaces, solo center, start, end
+Esto solo funciona si tengo height dictado:
+*/
+  /*  height: 100vh; */
+    align-items: center;
+    /* Para cajas como unidad y no como conjunto*/     
+    flex-basis: auto;
+/* Si yo quiero que una caja sea mas grande que las demas
+.a{
+    flex-basis: 50vh
+}
+*/
+
+/* Para reordenar las cajas:
+
+.a{ (class: "caja a"
+    order: 4;
+}
+    
+.b{ (class: "caja b"
+    order: 1;
+}
+        
+.c{ (class: "caja c"
+    order: 5;
+}
+        
+.d{ (class: "caja d"
+    order: 3;
+}
+        
+.e{ (class: "caja e"
+    order: 2;
+}
+
+*/
+
+}
+
+/* LAS PROPIEDADES DE FLEX SIEMPRE SE TRABAJAN SOBRE LA SECCION PADRE */
+

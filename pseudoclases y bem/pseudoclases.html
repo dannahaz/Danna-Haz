@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es-ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section>
+        <h2>: hover, : active y : visited</h2>
+        <a href="./bem.html" class="link">BEM</a>
+        <br>
+        <a href="./pseudoclases.html">Otra navegacion ya visitada</a>
+    </section>
+<!-- Hover es cuando pasamos el cursor por encima -->
+    <section>
+        <h2>:checked y :disabled</h2>
+        <select>
+            <option>Opcion 1</option>   
+            <option>Opcion 2</option>   
+            <option disabled>Opcion 3</option>   
+            <option>Opcion 4</option>   
+            <option>Opcion 5</option>   
+        </select>
+    </section>
+
+    <section>
+        <h2>:focus y :required</h2>
+           <form>
+                <label for="">Rojo en enfoque</label>
+                <input type="text" class="red">
+            </article>
+            <article>
+                <label for="">Azul  en enfoque</label>
+                <input type="email" name="" id="" class="blue">
+            </article>
+            <article>
+                <label for="">Requerida</label>
+                <input type="text" name="req" id="req" required>
+            </article>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>: hover, : active y : visited</h2>
+        <a href="./bem.html" class="link">BEM</a>
+        <br>
+        <a href="./pseudoclases.html">Otra navegacion ya visitada</a>
+    </section>
+
+<!-- Las pseudoclases se mencionan con dos puntos(:) en CSS
+ en CSS se veria asi
+ .link:hover{
+     padding: 50px
+ }
+
+ ACTIVE= cambia el fondo cuando mantengo apretado
+ .link:active{
+     background-color: grey;
+ }
+
+ VISITED= estilo cuando la pagina ya fue visitada
+ .a:active{
+     text-decoration: none
+     color: violet;
+ }
+
+CHECKED= ayuda visual, cuando seleccionas una opcion y queres q se vea con diferencia de color
+ .option:checked{
+     color: blue;
+ }
+
+DISABLED= propiedad de html.
+.option:disabled{
+     color: aqua;
+ }
+
+FOCUS= va en la class,  cuando clickeas el input cambia el color
+.red:focus{
+     color: red;
+     background-color: blue;
+ }
+
+REQUIRED= visualmente le indico al usuario que el input tengo que completarlo si o si, con color y con aviso
+.input:required{
+     color: green;
+     background-color; orange;
+ }
+
+
+ -->
+</body>
+</html>

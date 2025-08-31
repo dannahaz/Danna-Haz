@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Lo primero que hay que hacer es definir mi archivo, mi body, como un grid, para dividirlo:*/
+body{
+    height: 100vh; /* 100vh / ----- me asigna 10vh a la primera fila, 80vh a la segunda, 10hv a la tercera*/
+    width: 100vw;
+    display: grid;
+    grid-template-columns: repeat(/*cantidad de columnas, tamano de las columnas 3, 1fr);*/ 3, 1fr);
+    grid-template-rows: 1fr 8fr 1fr;
+    
+    /* 1 fr=fraction me asigna una fraccion para cada columna*/ /* 10vw 20vw 20vw 10vw 40vw;*/
+
+     /* fila 1= de 1fr, fila 2= 8fr, fila3=1fr. Defino las 3 filas con 1 fraccion a la primera y la ultima 8 fracciones a la segunda*/ 
+}
+
+.header{
+    background-color:blue;
+    /* para indicarle donde quiero que se posicione*/
+    grid-column: 1 / 4;
+    grid-row: 1 / 2; 
+    align-content: center;
+    justify-content: center;
+}
+
+.main{
+    background-color: aquamarine;
+    grid-column: 1 / 4;
+    grid-row: 2 / 3;
+
+    display: grid;
+    /* grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr); */
+    /*para centrar todos los elementos*/
+    justify-items: center;
+    align-items: center;
+
+    /*DEFINIMOS AREAS*/
+    grid-template-areas: 
+    "bl bl az az" /* CADA PAR DE COMILLAS ES UNA FILA*/ 
+    "bl bl ve ve" /* CADA ESPACIO ES LA SEPARACION */
+    "r g g g" /* EL PUNTO SIGNIFICA UN ESPACIO VACIO y hay que eliminar el color, es una CELDA VACIA */ 
+    "r vi vi ro"
+    ;
+}
+
+.footer{
+    background-color: brown;
+    grid-column: 1 / 4;
+    grid-row: 3  4;
+    align-content: center;
+    justify-content: center;
+
+    display: grid;
+    grid-column: 1fr 1fr;
+    grid-template-rows: 1fr; 
+}
+
+.footer h2{
+    align-content: center;
+    justify-items: center;
+}
+
+.item{
+    height: 90%;
+    width: 90%;
+    /* justify-items: center;
+    align-content: center; */
+    /*para redondear los bordes*/
+    border-radius: 25px; ;
+}
+
+/* Bloques de colores*/
+
+.a{
+    background-color: red;
+    /* grid-row: 1 / 3;
+    grid-column: 1 / 3; */
+    grid-area: bl;
+}
+
+.b{
+    background-color: orange;
+    /* grid-column: 3 / 5;
+    grid-row: 1 / 2; */
+    grid-area: az;
+}
+
+.c{
+    background-color: yellow;
+    /* grid-row: 2 / 3;
+    grid-column: 3 / 5; */
+    grid-area: ve;
+}
+
+.d{
+    background-color: green;
+    /* grid-row: 3 / 5;
+    grid-column: 1 / 2; */
+    grid-area: r;
+}
+
+.e{
+    background-color: lightblue;
+    /* grid-row: 3 / 4;
+    grid-column: 2 / 5; */
+    grid-area: g;
+}
+
+.f{
+    background-color: blue;
+    /* grid-row: 4 / 5;
+    grid-column: 2 / 4; */
+    grid-area: vi;
+}
+
+.g{
+    background-color: violet;
+   /* Para que ocupe todo height: 100%;
+    width: 100%;
+    grid-row: 1/5;
+    grid-column: 1/5;*/
+    grid-area: ro;
+}
+
+ /* Media Queris= regla (@) = MEDIDAS PARA DISTINTOS DISPOSITIVOS
+max-width HASTA que medida quiero que trabaje
+min-width DESDE que medida quiero que trabaje
+*/
+ /*Tablet*/
+ @media (min-width: 431px) and (max-width: 800px) {
+    .main{
+        grid-template-areas: 
+        "bl bl"
+        "bl bl"
+        "az ve"
+        "az ve"
+        "r g"
+        "r g"
+        "vi ro"
+        "vi ro"
+        ;
+        gap: 25px;
+    }
+    .a, .b, .c, .d, .e, .f, .g{
+        height: 50vh;   
+    }
+ }
+
+ /*Mobile*/
+ @media (min-width: 320px) and (max-width: 430px) {     
+    /* body{
+        height: 300vh;
+    } */
+
+    .main{
+        grid-template-areas: 
+        "bl"
+        "az"
+        "ve"
+        "r"
+        "g"
+        "vi"
+        "ro"
+        ;
+        gap: 20px;
+}
+.a, .b, .c, .d, .e, .f, .g{
+    height: 60vh;
+}
+/*max-width es maximo de ancho*/
+/* Podemos hacer cualquier tipo de cambio de pantalla de compu pasar al del celu, tamanio, orden, color, mientras sea dentro de media*/
+.a{
+    background-color: aliceblue;
+}
+
+.b{
+    background-color: beige;
+}
+
+.c{
+    background-color: cadetblue;
+}
+
+.d{
+    background-color: darkblue;
+}
+
+.e{
+    background-color: firebrick;
+}
+
+.f{
+    background-color: gainsboro;
+}
+
+.g{
+        background-color: honeydew;
+}
+ } 
